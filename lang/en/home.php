@@ -1,0 +1,25 @@
+<?php
+
+return [
+  'badge' => 'Software • Web • Mobile • Integration',
+  'hero_title' => 'Build digital products that move your business faster',
+  'hero_sub' => 'T3MPLEX designs and develops reliable web & mobile solutions — from prototype to production — with quality and long-term support.',
+  'cta_primary' => 'Contact Us',
+  'cta_secondary' => 'Explore Services',
+  'stats_1' => 'Projects Delivered',
+  'stats_2' => 'Industries Served',
+  'stats_3' => 'Client Satisfaction',
+  'services_title' => 'Our Services',
+  'services_sub' => 'Everything you need to plan, build, and scale.',
+  'solutions_title' => 'Business Solutions',
+  'solutions_sub' => 'Ready-to-use solutions customized for your workflow.',
+  'why_title' => 'Why choose T3MPLEX',
+  'why_sub' => 'Clear communication, strong engineering, and dependable delivery — so you can launch with confidence.',
+  'cs_title' => 'Case Studies',
+  'cs_sub' => 'Real outcomes from real projects.',
+  'blog_title' => 'Latest Blogs',
+  'blog_sub' => 'Tips, insights, and product updates.',
+  'cta_band_title' => 'Ready to build your next product?',
+  'cta_band_sub' => 'Tell us your goals — we’ll propose a plan, timeline, and budget.',
+  'cta_band_btn' => 'Get a quote',
+];
